@@ -371,4 +371,4 @@ try {
     Write-Host "  Error accessing system information: $($_.Exception.Message)" -ForegroundColor Red
 }
 
-Write-Host "`nCheck Complete, hit up @praiselily if u run into any issues." -ForegroundColor Cyan
+Write-Host "`nCheck Complete, hit up @unusuallyplacid if u run into any issues." -ForegroundColor Cyan
